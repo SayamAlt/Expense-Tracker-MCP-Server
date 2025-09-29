@@ -1,0 +1,11 @@
+from fastmcp import FastMCP
+from app import app
+
+# Convert FastAPI app to FastMCP server
+mcp = FastMCP.from_fastapi(
+    app=app,
+    name="Expense Tracker server"
+)
+
+if __name__ == "__main__":
+    mcp.run()
